@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forge Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #eee;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 50px;
+    }
+    select, input, button {
+      padding: 8px;
+      font-size: 1rem;
+      border-radius: 6px;
+    }
+    #outputBox {
+      white-space: pre-wrap;
+      background: #222;
+      padding: 10px;
+      border-radius: 8px;
+      width: 80%;
+      max-width: 600px;
+      min-height: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Forge Calculator</h1>
+
+  <label>Final Last Requirement:
+    <select id="finalLastReq">
+      <option>Light Hit</option>
+      <option>Medium Hit</option>
+      <option selected>Hard Hit</option>
+      <option>Draw</option>
+      <option>Punch</option>
+      <option>Bend</option>
+      <option>Upset</option>
+      <option>Shrink</option>
+      <option>None</option>
+    </select>
+  </label>
+
+  <label>Second Last Requirement:
+    <select id="secondLastReq">
+      <option>Light Hit</option>
+      <option>Medium Hit</option>
+      <option selected>Hard Hit</option>
+      <option>Draw</option>
+      <option>Punch</option>
+      <option>Bend</option>
+      <option>Upset</option>
+      <option>Shrink</option>
+      <option>None</option>
+    </select>
+  </label>
+
+  <label>Third Last Requirement:
+    <select id="thirdLastReq">
+      <option>Light Hit</option>
+      <option>Medium Hit</option>
+      <option selected>Hard Hit</option>
+      <option>Draw</option>
+      <option>Punch</option>
+      <option>Bend</option>
+      <option>Upset</option>
+      <option>Shrink</option>
+      <option>None</option>
+    </select>
+  </label>
+
+  <label>Input Value:
+    <input type="number" id="inputValue" placeholder="Enter a number" />
+  </label>
+
+  <button id="runButton">Run Forge</button>
+
+  <div id="outputBox"></div>
+
+  <!-- Load script AFTER elements -->
+  <script src="forge.js"></script>
+</body>
+</html>
